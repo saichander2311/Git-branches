@@ -1,7 +1,5 @@
 # Git Branch Merging Task Commands
 
-Source converted from the attached text file. [file:1]
-
 ```bash
 mkdir Git-branch-merging
 cd Git-branch-merging/
